@@ -1,0 +1,7 @@
+{
+  "name": "flux",
+  "description": "A stylish social platform for developers featuring memes, work updates, a 3D solar system for relaxation, and an interactive particle playground controlled by motion.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
